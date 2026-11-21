@@ -1,0 +1,14 @@
+.venv/
+data/*
+!data/.gitkeep
+__pycache__/
+*.pt
+*.pth
+*.safetensors
+wandb/
+.ipynb_checkpoints/
+checkpoint-*/
+*.bin
+*.ckpt
+.env
+.vscode/

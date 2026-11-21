@@ -1,0 +1,15 @@
+Popraw środowisko w folderze "sts-projekt". Nie twórz żadnych plików z kodem (.py, .ipynb).
+
+1. Zainstaluj najnowszy Python 3.12.x (np. winget install Python.Python.3.12
+   albo instalator z python.org). Starego 3.12.0 nie usuwaj, jeśli coś od niego zależy.
+2. Usuń .venv i utwórz go od nowa na nowym 3.12.x.
+3. Zainstaluj pakiety z requirements.txt (torch w wersji CPU).
+4. Nadpisz requirements.txt wersjami przypiętymi (==) dla 14 pakietów z listy
+   (bez zależności pośrednich), zgodnie z faktycznie zainstalowanymi wersjami.
+5. W .gitignore zamień linię "data/" na:
+   data/*
+   !data/.gitkeep
+6. Zarejestruj ponownie kernel Jupyter "sts-projekt" (nowy .venv).
+7. Sprawdź: uruchom python -c "import datasets, gensim, sentence_transformers, torch; print('ok')"
+   i potwierdź, że przy zamykaniu nie ma już błędu _recursion_count.
+8. Wypisz wersję Pythona, wersje pakietów i wynik testu z punktu 7.
