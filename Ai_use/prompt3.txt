@@ -1,0 +1,11 @@
+Dobra srpawć czy gitignore jest w dobrych miejscach itd itp i przygotuj mi komendy do dodania do repo na github
+
+https://github.com/Kacper484/NLP-Podobie-stwo-semantyczne-zda-
+to link do niego daj mi komende ja kcomita
+
+Dodaj też do gitignore:
+checkpoint-*/
+*.bin
+*.ckpt
+.env
+.vscode/

@@ -12,3 +12,4 @@ checkpoint-*/
 *.ckpt
 .env
 .vscode/
+wandb/api-key.txt

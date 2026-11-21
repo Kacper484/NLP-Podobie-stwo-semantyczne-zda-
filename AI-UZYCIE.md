@@ -38,3 +38,17 @@ Popraw środowisko w folderze "sts-projekt". Nie twórz żadnych plików z kodem
 7. Sprawdź: uruchom python -c "import datasets, gensim, sentence_transformers, torch; print('ok')"
    i potwierdź, że przy zamykaniu nie ma już błędu _recursion_count.
 8. Wypisz wersję Pythona, wersje pakietów i wynik testu z punktu 7.
+
+
+Prompt 3:
+Dobra srpawć czy gitignore jest w dobrych miejscach itd itp i przygotuj mi komendy do dodania do repo na github
+
+https://github.com/Kacper484/NLP-Podobie-stwo-semantyczne-zda-
+to link do niego daj mi komende ja kcomita
+
+Dodaj też do gitignore:
+checkpoint-*/
+*.bin
+*.ckpt
+.env
+.vscode/

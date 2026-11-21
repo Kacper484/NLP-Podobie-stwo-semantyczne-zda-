@@ -39,4 +39,6 @@ wariant TF-IDF + cosine
 - testy na kilku seedach
 
 **Link do wandb**
-w krotce
+[MiniLM](https://forge.coreweave.com/wandb/kacperkaszuba03-kacper-kaszuba/sts-benchmark/runs/jm6wicdm)
+
+[TF-IDF](https://forge.coreweave.com/wandb/kacperkaszuba03-kacper-kaszuba/sts-benchmark/runs/p74elvqg)
