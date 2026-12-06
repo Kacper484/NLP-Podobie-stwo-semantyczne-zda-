@@ -1,0 +1,13 @@
+W zalączniku dodałam wymagania do projektu (temat_35_sts-benchmark.pdf), to co się udało do tej pory zrobić jest na githubie: https://github.com/Kacper484/NLP-Podobie-stwo-semantyczne-zda-$0
+
+Ponizej wklejam:
+1. tabele wynikow
+2. dodatkowe wyniki: rozkład odpowiedzi LLM, test symetrii, 5 największych błędów word2vec
+3. moje wstępne wnioski po kazdym kroku
+
+Sprawdź moje wnioski:
+- czy każdy wniosek wynika z liczb (popraw jeśli coś się nie zgadza z tabelą)
+- czy czegoś ważnego nie zauważyłam w wynikach
+- czy nie wyciągam złych/za mocnych wniosków z przebiegu
+
+Napisz poprawione wnioski krótko, w punktach, z liczbami, po polsku, nie dodawaj niczego czego nie da się poprzeć wynikami.
