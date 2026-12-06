@@ -2,7 +2,7 @@
 
 **Zespół:**
 - Kacper Kaszuba, nr albumu: 64866, e-mail: dsw64866@student.ideis.pl
-- Maria Duda, nr albumu: , e-mail:
+- Maria Duda, nr albumu: 64858, e-mail: dsw64858@student.ideis.pl
 
 **Uruchamianie**
 1.  `python -m venv .venv` + aktywacja
