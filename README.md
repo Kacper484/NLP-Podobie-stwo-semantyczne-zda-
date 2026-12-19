@@ -42,3 +42,5 @@ wariant TF-IDF + cosine
 [MiniLM](https://forge.coreweave.com/wandb/kacperkaszuba03-kacper-kaszuba/sts-benchmark/runs/jm6wicdm)
 
 [TF-IDF](https://forge.coreweave.com/wandb/kacperkaszuba03-kacper-kaszuba/sts-benchmark/runs/p74elvqg)
+
+[Cały](https://forge.coreweave.com/wandb/kacperkaszuba03-kacper-kaszuba/sts-benchmark?nw=nwuserkacperkaszuba03)
